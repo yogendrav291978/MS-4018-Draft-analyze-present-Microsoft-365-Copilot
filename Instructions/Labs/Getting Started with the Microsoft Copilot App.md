@@ -20,7 +20,7 @@ This instructor-led lab introduces the Microsoft Copilot app. You will explore i
 **Prerequisite:** A Microsoft account or work/school account  
 **Lab type:** Individual hands-on exercises
 
-**Reference:** [Get started with the Microsoft Copilot app | Microsoft Support](https://support.microsoft.com/)
+**Reference:** [Get started with the Microsoft Copilot app | Microsoft Support](https://support.microsoft.com/en-gb/microsoft-365-copilot/what-is-microsoft-copilot-app?nochrome=true)
 
 > [!NOTE]
 > Microsoft is rolling out a new Home experience where Chat and Cowork come together. Screens and available features may vary by account, license, and rollout status. Some features in this lab may not be available to every learner.
@@ -335,3 +335,4 @@ Confirm your progress:
 Follow this introductory lab with a 30-minute brainstorming challenge. In groups, use Copilot to design an employee engagement initiative and present your best ideas.
 
 **End of Lab**
+
